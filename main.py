@@ -1,9 +1,16 @@
-"""Entry for u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b: prints the one line."""
+"""One-line entry: a self-incriminating bug line.
 
-LINE = 'Login rejects my new password because I forgot it and keep confidently typing the old one'
+Prints exactly one line, as the bounty asks.
+"""
+
+LINE = (
+    "Login rejects my new password because I forgot it and keep "
+    "confidently typing the old one"
+)
 
 
 def main() -> None:
+    """Print the entry line."""
     print(LINE)
 
 
